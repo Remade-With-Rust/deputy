@@ -16,7 +16,7 @@ deputy-store = { path = "../deputy-store", version = "0.4.3" }
 serde = { workspace = true }
 serde_json = { workspace = true }
 # Extract prod .crate tarballs into a Cargo vendor tree (pure Rust, no C).
-flate2 = "1"
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
 tar = "0.4"
 sha2 = "0.10"
 

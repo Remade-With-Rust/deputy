@@ -30,7 +30,7 @@ tower-http = { version = "0.6", features = ["cors"] }
 # GitHub REST client (list/acquire the user's repos via OAuth or a PAT). rustls, no OpenSSL.
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 # RUSTSEC advisory-db importer: download + decompress the tarball, parse the TOML frontmatter.
-flate2 = "1"
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
 tar = "0.4"
 toml = "0.8"
 semver = "1"

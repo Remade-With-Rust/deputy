@@ -5711,9 +5711,9 @@ checksum = "32b33056772f9ff573e20dd445997d4aa35e459593734d51674fbfab9f90366c"
 
 [[package]]
 name = "rusty_alloc"
-version = "2.2.6"
+version = "2.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "318c1ca44267aa30e631ed57f8c1db3e25991374bdadc35d97db11b65faba496"
+checksum = "fbc3c5d570c6a698fe1329b5abfbadeb3993723dc06af6c0dad541b2a34e1ff9"
 dependencies = [
  "libc",
  "portable-atomic",
@@ -5722,9 +5722,9 @@ dependencies = [
 
 [[package]]
 name = "rusty_alloc-api"
-version = "2.2.6"
+version = "2.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "613568557b57208dff4fa2cdb1ada1bc98339d3cc3ab9533edd712c4946165b4"
+checksum = "99a38e4517642f7c2123e8a27200b15f06d763b59ab7a33d57a2f82dd958e66d"
 dependencies = [
  "rusty_alloc",
 ]
@@ -5773,9 +5773,9 @@ source = "git+https://github.com/Remade-With-Rust/rusty_zlib?tag=v0.1.4#f79c32d2
 
 [[package]]
 name = "rusty_zstd"
-version = "0.4.1"
+version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "145055be9e2940b6b6ad3e5d5bcb09083db51f0112837a89658fd44ca2bf0c40"
+checksum = "9e8078cd572dcaf7e1f346a184f36bfcca77d755270ef7212c1d756ea399bc5a"
 
 [[package]]
 name = "ryu"
@@ -5867,6 +5867,12 @@ dependencies = [
  "servo_arc",
  "smallvec",
 ]
+
+[[package]]
+name = "self_cell"
+version = "1.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
 
 [[package]]
 name = "semver"
@@ -6293,9 +6299,9 @@ dependencies = [
 
 [[package]]
 name = "spacedb-store"
-version = "0.7.1"
+version = "0.7.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d27a2e85739cc7ff86c3b116aa2204bd8dc1d438741828761ee05c0dcd3dfac5"
+checksum = "7ab4eefb00d4ffbefbc0b75acc8a9c965a41e614a29e531e024296c8b67a9b2d"
 dependencies = [
  "aes-gcm",
  "blake3",
@@ -6304,6 +6310,7 @@ dependencies = [
  "rand 0.8.8",
  "redb",
  "rusty_zstd",
+ "self_cell",
  "serde",
  "thiserror 1.0.69",
  "zeroize",

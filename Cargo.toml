@@ -52,3 +52,11 @@ rusty_a11y = { version = "0.2", default-features = false }
 # Security/perf posture for shipped binaries; revisit during M8 hardening.
 overflow-checks = true
 lto = "thin"
+
+# The house zlib: rusty_zlib, the Remade-With-Rust fork of zlib-rs. flate2's
+# zlib-rs backend depends on zlib-rs ^0.6; this shim (a package named zlib-rs
+# that re-exports rusty_zlib) redirects it. Verify with
+# `cargo tree -e normal,features -i rusty_zlib` -- Cargo ignores a patch that
+# matches nothing, with only a warning.
+[patch.crates-io]
+zlib-rs = { git = "https://github.com/Remade-With-Rust/rusty_zlib", tag = "v0.1.4" }

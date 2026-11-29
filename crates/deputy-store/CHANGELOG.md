@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.4](https://github.com/Remade-With-Rust/deputy/compare/deputy-store-v0.4.3...deputy-store-v0.4.4) - 2026-11-29
+
+### Other
+
+- update Cargo.toml dependencies
+
 ## [0.4.3](https://github.com/Remade-With-Rust/deputy/compare/deputy-store-v0.4.2...deputy-store-v0.4.3) - 2026-10-17
 
 ### Other

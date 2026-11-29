@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.4](https://github.com/Remade-With-Rust/deputy/compare/deputy-analyze-v0.4.3...deputy-analyze-v0.4.4) - 2026-11-29
+
+### Other
+
+- route flate2 through rusty_zlib, the house zlib ([#16](https://github.com/Remade-With-Rust/deputy/pull/16))
+
 ## [0.4.3](https://github.com/Remade-With-Rust/deputy/compare/deputy-analyze-v0.4.2...deputy-analyze-v0.4.3) - 2026-10-17
 
 ### Other

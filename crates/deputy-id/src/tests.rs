@@ -242,6 +242,7 @@ fn anchor_store_enforces_genesis_and_version() {
                 (v, hash)
             })
             .collect(),
+        pq: None,
     };
 
     store.check_and_update(did, &presented(genesis, 5)).unwrap(); // first sight

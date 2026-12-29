@@ -43,6 +43,7 @@ fn test_session(exp: u64) -> Session {
         iat: 0,
         exp,
         aud: "https://deputy.local".to_owned(),
+        pq: None,
     }
 }
 

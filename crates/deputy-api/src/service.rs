@@ -1379,6 +1379,7 @@ impl DeputyService {
             iat: 0,
             exp: u64::MAX,
             aud: LOCAL_DID.to_owned(),
+            pq: None,
         }
     }
 

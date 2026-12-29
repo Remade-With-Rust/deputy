@@ -30,7 +30,7 @@ mata-cap = "0.2.0"
 spacedb-sdk = { version = "0.7.1", default-features = false }
 spacedb-access = "0.7.1"
 spacedb-store = "0.8.1"
-spacedb-crdt = "0.7.1"
+spacedb-crdt = "0.8.1"
 spacedb-durability = "0.7.1"
 spacedb-replica = "0.7.1"
 spacedb-meter = "0.7.1"

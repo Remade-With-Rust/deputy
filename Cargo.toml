@@ -27,7 +27,7 @@ mata-cap = "0.2.0"
 
 # Storage — SpaceDB 0.5. Libraries MUST take spacedb-sdk with default-features = false
 # so they do not install rusty_alloc into every consumer.
-spacedb-sdk = { version = "0.7.1", default-features = false }
+spacedb-sdk = { version = "0.8.0", default-features = false }
 spacedb-access = "0.7.1"
 spacedb-store = "0.8.1"
 spacedb-crdt = "0.8.1"

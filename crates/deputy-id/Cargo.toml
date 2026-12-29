@@ -19,7 +19,7 @@ mid-signin = "=0.2.1"
 [dev-dependencies]
 # Token-minting harness for tests: mint real wallet-style mID tokens, then verify them. Same
 # pinned versions as the kit's core so the canonical wire format matches exactly.
-mid-verify = "=0.2.1"
+mid-verify = "0.4.0"
 mid-issuer = "=0.2.0"
 kms-client = "=0.2.0"
 p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }

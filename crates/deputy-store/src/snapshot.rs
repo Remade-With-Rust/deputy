@@ -2,7 +2,7 @@
 //!
 //! A snapshot archives the vault's already-encrypted files into one blob, compresses
 //! it with rusty_zstd, Reed-Solomon erasure-codes it into `data + parity` shards, and
-//! writes the manifest + shards out (oxicode on the internal wire). Up to `parity`
+//! writes the manifest + shards out (rusty_bincode on the internal wire). Up to `parity`
 //! shards can be lost and the vault still reconstructs from any `data` of them.
 
 use std::collections::BTreeMap;
@@ -38,12 +38,13 @@ fn snap_err(e: impl std::fmt::Display) -> StoreError {
 }
 
 fn wire_encode<T: Serialize>(value: &T) -> Result<Vec<u8>> {
-    oxicode::serde::encode_to_vec(value, oxicode::config::standard()).map_err(snap_err)
+    rusty_bincode::serde::encode_to_vec(value, rusty_bincode::config::standard()).map_err(snap_err)
 }
 
 fn wire_decode<T: DeserializeOwned>(bytes: &[u8]) -> Result<T> {
     let (value, _) =
-        oxicode::serde::decode_from_slice(bytes, oxicode::config::standard()).map_err(snap_err)?;
+        rusty_bincode::serde::decode_from_slice(bytes, rusty_bincode::config::standard())
+            .map_err(snap_err)?;
     Ok(value)
 }
 

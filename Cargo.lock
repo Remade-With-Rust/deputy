@@ -6015,9 +6015,9 @@ dependencies = [
 
 [[package]]
 name = "rusty_erasure"
-version = "0.4.5"
+version = "0.4.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c8aa8dc8c8a2a01c683e8ee7399b6640e169ee694bce0d186916273a9ee62165"
+checksum = "ffe6e1e941dd425a2a8a0eab563959cfc8175a643a31344f0847bc10f5f346bc"
 dependencies = [
  "rusty_erasure-accel",
  "rusty_erasure-core",
@@ -6025,18 +6025,18 @@ dependencies = [
 
 [[package]]
 name = "rusty_erasure-accel"
-version = "0.4.5"
+version = "0.4.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23c4dde2a3f41b0249399707bad9000cc83f2e8f35967d6e4e0c553e6d609454"
+checksum = "b434834d9e9b9c896a625a16d2fc7c1f236dd40e8d427b3d907a797396f201d1"
 dependencies = [
  "rusty_erasure-core",
 ]
 
 [[package]]
 name = "rusty_erasure-core"
-version = "0.4.5"
+version = "0.4.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e3aadd7ecd86aa69b7b5a2899797495a951c1a69335871d200aa1c7954d7c8a1"
+checksum = "1362ed5d143711709439bf7be3137523e3a9cdf8f29ce31c83cb91e892beeeb2"
 
 [[package]]
 name = "rusty_symbols"

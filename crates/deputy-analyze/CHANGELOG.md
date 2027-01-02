@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.5](https://github.com/Remade-With-Rust/deputy/compare/deputy-analyze-v0.4.4...deputy-analyze-v0.4.5) - 2027-01-02
+
+### Other
+
+- release v0.4.5 ([#19](https://github.com/Remade-With-Rust/deputy/pull/19))
+
 ## [0.4.4](https://github.com/Remade-With-Rust/deputy/compare/deputy-analyze-v0.4.3...deputy-analyze-v0.4.4) - 2026-11-29
 
 ### Other

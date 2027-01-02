@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.5](https://github.com/Remade-With-Rust/deputy/compare/deputy-id-v0.4.4...deputy-id-v0.4.5) - 2027-01-02
+
+### Other
+
+- bump spacedb-store to 0.8.1 ([#22](https://github.com/Remade-With-Rust/deputy/pull/22))
+
 ## [0.4.3](https://github.com/Remade-With-Rust/deputy/compare/deputy-id-v0.4.2...deputy-id-v0.4.3) - 2026-10-17
 
 ### Other

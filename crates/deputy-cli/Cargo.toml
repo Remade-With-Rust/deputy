@@ -15,13 +15,13 @@ name = "deputy"
 path = "src/main.rs"
 
 [dependencies]
-deputy-alloc = { path = "../deputy-alloc", version = "0.4.4" }
-deputy-core = { path = "../deputy-core", version = "0.4.4" }
-deputy-store = { path = "../deputy-store", version = "0.4.4" }
-deputy-ecosystem = { path = "../deputy-ecosystem", version = "0.4.4" }
-deputy-acquire = { path = "../deputy-acquire", version = "0.4.4" }
-deputy-analyze = { path = "../deputy-analyze", version = "0.4.4" }
-deputy-scan = { path = "../deputy-scan", version = "0.4.4" }
-deputy-deploy = { path = "../deputy-deploy", version = "0.4.4" }
-deputy-api = { path = "../deputy-api", version = "0.4.4" }
+deputy-alloc = { path = "../deputy-alloc", version = "0.4.5" }
+deputy-core = { path = "../deputy-core", version = "0.4.5" }
+deputy-store = { path = "../deputy-store", version = "0.4.5" }
+deputy-ecosystem = { path = "../deputy-ecosystem", version = "0.4.5" }
+deputy-acquire = { path = "../deputy-acquire", version = "0.4.5" }
+deputy-analyze = { path = "../deputy-analyze", version = "0.4.5" }
+deputy-scan = { path = "../deputy-scan", version = "0.4.5" }
+deputy-deploy = { path = "../deputy-deploy", version = "0.4.5" }
+deputy-api = { path = "../deputy-api", version = "0.4.5" }
 clap = { version = "4", features = ["derive"] }
